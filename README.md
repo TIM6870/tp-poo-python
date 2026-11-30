@@ -7,3 +7,6 @@ Pc03 a 8 Go
 
 Panne et réparation
 Déclarez PC02 en panne
+
+Puissant ou non
+Tester les trois pc
