@@ -1,1 +1,9 @@
 # tp-poo-python
+
+La classe Ordinateur
+
+Modifier un attribut
+Pc03 a 8 Go
+
+Panne et réparation
+Déclarez PC02 en panne
