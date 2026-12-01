@@ -14,3 +14,5 @@ Tester les trois pc
 Ajouter de la memoire 
 
 Methode STR
+
+Compteur panne
