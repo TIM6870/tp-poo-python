@@ -16,3 +16,5 @@ Ajouter de la memoire
 Methode STR
 
 Compteur panne
+
+Le plus puissant
